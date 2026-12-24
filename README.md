@@ -25,3 +25,7 @@ Download `bluetoothSettings.qmd` from the [latest release](https://github.com/rm
 Copy to `/home/root/xovi/exthome/qt-resource-rebuilder/` and restart xovi.
 
 The `icons/bluetooth.rcc` file must also be placed alongside the QMD.
+
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/bluetooth-settings](https://support.scottlabs.io/p/bluetooth-settings).
